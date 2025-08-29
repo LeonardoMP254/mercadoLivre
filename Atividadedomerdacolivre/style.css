@@ -1,0 +1,100 @@
+body{
+    margin: 0; /*Remove a margem padrão do navegador*/
+}
+body{
+    background: linear-gradient( #FFE700);
+}
+.nav-search-input {
+    width: 450px;   /* Largura do campo */
+    height: 40px;   /* Altura do campo */
+    font-size: 16px; /* Tamanho da fonte dentro do input */
+    padding: 5px 10px; /* Espaçamento interno */
+    border-radius: 8px; /* Deixa os cantos arredondados (opcional) */
+    border: 1px solid #ccc; /* Borda mais bonita */
+}
+ul{
+    list-style: none;/*Mudas as bolinhas dos indices*/
+
+    padding: 0; /*Remove o espaço interno da lista*/ 
+    padding-top: 0;
+    /*padding-letf: 0; 
+    padding-right: 0;
+    padding-buttom*/
+    transition: all 8s;
+
+}
+
+main{
+    padding: 20px;
+    justify-content: space-around;
+    align-items: center;
+
+}
+.hhuh{
+    background: linear-gradient( #FFE700, #fff);
+    background-repeat: no-repeat;
+    background-size: cover;  
+}
+nav{
+    background-color: #FFE700;
+    padding: 0 20px; /*Adiciona espaçamento interno a esquerda e a direita*/
+
+    /*padding-letf: 0; 
+    padding-right: 0; */
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+h1, p{
+    color: #000; /*Definir a cor do texto*/
+}
+
+nav, ul{
+    display: flex;
+    flex-direction: row;
+
+}
+.features {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px; /* Espaço entre os blocos */
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+li{
+    padding: 0 20px;
+     transition: all 5s;
+     
+}
+
+li:hover, h1:hover{
+    cursor: pointer; /* Some o muse e aparece uma maozinha*/
+    opacity: 0.8; /*Deixa o item mais claro ao passar o mouse*/
+    background-color: aliceblue;
+
+}
+.ollo{
+padding: 40px 20px;
+
+}
+.features {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px; /* Espaço entre os blocos */
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.feature-item {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    width: 300px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+

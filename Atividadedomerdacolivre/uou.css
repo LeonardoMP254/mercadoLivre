@@ -1,0 +1,71 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+    padding: 40px 20px;
+
+}
+.features {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px; /* Espaço entre os blocos */
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.feature-item{
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    width: 300px; 
+}
+
+.textinhos{
+    padding: 20px;
+    border-radius: 12px;
+    text-align: justify;
+    width: 3000px; 
+}
+
+h2, img{
+    display: flex; /* separa os footer*/
+    justify-content: space-between; /* espaço entre as footer*/
+    flex-wrap: wrap;
+    gap: 20px;
+    /*espaçamento entre os fig*/
+    max-width: 1200px; /*tamanho maximo*/
+    margin: auto;
+}
+footer{
+    background-color: #fff;
+    color: #000;
+    padding: 30px 20px;
+}
+
+.footer-links {
+    margin-bottom: 10px;
+}
+.footer-links a {
+    text-decoration: none;
+    margin: 0 8px;
+    color: #333;
+    transition: color 0.2s;
+}
+
+footer p {
+    margin: 5px 0;
+    color: #666;
+}
+
+.social-icons a{
+    color: #fff;
+    margin-right: 15px; /* espaçamento entre as logos dos sites*/
+    font-size: 20px; /*aumentar os tamanhos das logo dos sites*/
+    transition: 0.7s; 
+}
+
+.social-icons a:hover{
+    color: #00bcd4; /*fica azul quando passa o mouse*/
+}
